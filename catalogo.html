@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo | AditaEquipos SAS</title>
+  <link rel="icon" href="img/logo.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="productos.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- ENCABEZADO -->
+<header class="header">
+  <div class="container header-inner">
+
+    <a class="brand" href="index.html">
+      <img src="img/logo.jpeg" alt="Logo AditaEquipos">
+      <span class="brand-name">
+        adita<span>equipos</span>
+        <center><small>SAS</small></center>
+      </span>
+    </a>
+
+    <!-- Menú -->
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="index.html#nosotros">Nosotros</a>
+      <a href="catalogo.html" aria-current="page">Catálogo</a>
+      <a href="index.html#proveedor">Proveedor</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+
+    <!-- Botón del carrito -->
+    <a class="cart-link" href="#carrito">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M2 3h3l3 13h12l2-9H6"></path>
+        <circle cx="9" cy="20" r="1.5"></circle>
+        <circle cx="19" cy="20" r="1.5"></circle>
+      </svg>
+      <span>Carrito</span>
+      <span class="count">0</span>
+    </a>
+
+  </div>
+</header>
+
+<main>
+
+<!-- PRESENTACIÓN -->
+<section class="catalog-banner" id="inicio">
+  <div class="container">
+    <p class="eyebrow"><span></span>MARTILLOS HIDRÁULICOS EDDIE</p>
+    <h1>Catálogo de <em>equipos.</em></h1>
+    <p class="hero-description">
+      Encuentra el martillo hidráulico adecuado para las necesidades de tu proyecto.
+    </p>
+  </div>
+</section>
+
+<!-- CATÁLOGO -->
+<section class="section catalog" id="catalogo">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow dark"><span></span>NUESTRAS REFERENCIAS</p>
+        <h2>Encuentra tu equipo<span class="orange">.</span></h2>
+      </div>
+      <p>Consulta las características de cada martillo y selecciona los productos que deseas cotizar.</p>
+    </div>
+
+    <!-- Buscador y filtros -->
+    <div class="filters">
+      <label for="buscar">
+        Buscar modelo
+        <input type="search" id="buscar" placeholder="Ej. EDDIE135F">
+      </label>
+
+      <label for="filtrar-linea">
+        Línea de productos
+        <select id="filtrar-linea">
+          <option value="">Todas</option>
+          <option value="Ligera">Ligera</option>
+          <option value="Mediana">Mediana</option>
+          <option value="Pesada">Pesada</option>
+        </select>
+      </label>
+    </div>
+
+    <p id="resultados" class="catalog-note" role="status">7 referencias</p>
+
+    <div class="product-grid">
+
+      <!-- PRODUCTO 1: EDDIE53 -->
+      <article class="product-card" data-product="eddie53">
+        <div class="product-image">
+          <img src="img/EDDIE53.jpeg" alt="Martillo hidráulico EDDIE53" loading="lazy">
+        </div>
+
+        <div class="product-body">
+          <p class="product-type">LÍNEA LIGERA · MONTAJE SUPERIOR</p>
+          <h3>EDDIE53</h3>
+          <p>Martillo compacto de la línea ligera, orientado a trabajos de construcción y renovación.</p>
+          <strong class="price">Consultar precio</strong>
+
+          <button class="button detail-button" type="button" data-detalle="eddie53">
+            Ver información técnica ↗
+          </button>
+
+          <div class="product-actions">
+            <div class="quantity">
+              <label for="cantidad-eddie53">Cantidad</label>
+              <input type="number" id="cantidad-eddie53" min="1" max="999" step="1" value="1">
+            </div>
+            <button class="button button-primary" type="button" data-agregar="eddie53" disabled>
+              Añadir al carrito
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 2: EDDIE68 -->
+      <article class="product-card" data-product="eddie68">
+        <div class="product-image">
+          <img src="img/EDDIE68.jpeg" alt="Martillo hidráulico EDDIE68" loading="lazy">
+        </div>
+
+        <div class="product-body">
+          <p class="product-type">LÍNEA LIGERA · SILENCIADO</p>
+          <h3>EDDIE68</h3>
+          <p>Modelo de línea ligera con carcasa cerrada de tipo silenciado.</p>
+          <strong class="price">Consultar precio</strong>
+
+          <button class="button detail-button" type="button" data-detalle="eddie68">
+            Ver información técnica ↗
+          </button>
+
+          <div class="product-actions">
+            <div class="quantity">
+              <label for="cantidad-eddie68">Cantidad</label>
+              <input type="number" id="cantidad-eddie68" min="1" max="999" step="1" value="1">
+            </div>
+            <button class="button button-primary" type="button" data-agregar="eddie68" disabled>
+              Añadir al carrito
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 3: EDDIE80 -->
+      <article class="product-card" data-product="eddie80">
+        <div class="product-image">
+          <img src="img/EDDIE80.jpeg" alt="Martillo hidráulico EDDIE80" loading="lazy">
+        </div>
+
+        <div class="product-body">
+          <p class="product-type">LÍNEA LIGERA · RETROEXCAVADORA</p>
+          <h3>EDDIE80</h3>
+          <p>Modelo para retroexcavadoras, con diseño compacto y configuración de montaje específica.</p>
+          <strong class="price">Consultar precio</strong>
+
+          <button class="button detail-button" type="button" data-detalle="eddie80">
+            Ver información técnica ↗
+          </button>
+
+          <div class="product-actions">
+            <div class="quantity">
+              <label for="cantidad-eddie80">Cantidad</label>
+              <input type="number" id="cantidad-eddie80" min="1" max="999" step="1" value="1">
+            </div>
+            <button class="button button-primary" type="button" data-agregar="eddie80" disabled>
+              Añadir al carrito
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 4: EDDIE135F -->
+      <article class="product-card" data-product="eddie135f">
+        <div class="product-image">
+          <img src="img/EDDIE135F.jpeg" alt="Martillo hidráulico EDDIE135F" loading="lazy">
+        </div>
+
+        <div class="product-body">
+          <p class="product-type">LÍNEA MEDIANA · MONTAJE SUPERIOR</p>
+          <h3>EDDIE135F</h3>
+          <p>Modelo de línea mediana para proyectos de construcción, minería y renovación.</p>
+          <strong class="price">Consultar precio</strong>
+
+          <button class="button detail-button" type="button" data-detalle="eddie135f">
+            Ver información técnica ↗
+          </button>
+
+          <div class="product-actions">
+            <div class="quantity">
+              <label for="cantidad-eddie135f">Cantidad</label>
+              <input type="number" id="cantidad-eddie135f" min="1" max="999" step="1" value="1">
+            </div>
+            <button class="button button-primary" type="button" data-agregar="eddie135f" disabled>
+              Añadir al carrito
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 5: EDDIE150 -->
+      <article class="product-card" data-product="eddie150">
+        <div class="product-image">
+          <img src="img/EDDIE150.jpeg" alt="Martillo hidráulico EDDIE150" loading="lazy">
+        </div>
+
+        <div class="product-body">
+          <p class="product-type">LÍNEA MEDIANA · MONTAJE SUPERIOR</p>
+          <h3>EDDIE150</h3>
+          <p>Martillo de línea mediana para proyectos de infraestructura y demolición profesional.</p>
+          <strong class="price">Consultar precio</strong>
+
+          <button class="button detail-button" type="button" data-detalle="eddie150">
+            Ver información técnica ↗
+          </button>
+
+          <div class="product-actions">
+            <div class="quantity">
+              <label for="cantidad-eddie150">Cantidad</label>
+              <input type="number" id="cantidad-eddie150" min="1" max="999" step="1" value="1">
+            </div>
+            <button class="button button-primary" type="button" data-agregar="eddie150" disabled>
+              Añadir al carrito
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 6: EDDIE155 -->
+      <article class="product-card" data-product="eddie155">
+        <div class="product-image">
+          <img src="img/EDDIE155.jpeg" alt="Martillo hidráulico EDDIE155" loading="lazy">
+        </div>
+
+        <div class="product-body">
+          <p class="product-type">LÍNEA MEDIANA · MONTAJE SUPERIOR</p>
+          <h3>EDDIE155</h3>
+          <p>Modelo de línea mediana para proyectos industriales de mayor escala.</p>
+          <strong class="price">Consultar precio</strong>
+
+          <button class="button detail-button" type="button" data-detalle="eddie155">
+            Ver información técnica ↗
+          </button>
+
+          <div class="product-actions">
+            <div class="quantity">
+              <label for="cantidad-eddie155">Cantidad</label>
+              <input type="number" id="cantidad-eddie155" min="1" max="999" step="1" value="1">
+            </div>
+            <button class="button button-primary" type="button" data-agregar="eddie155" disabled>
+              Añadir al carrito
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PRODUCTO 7: EDDIE175 -->
+      <article class="product-card" data-product="eddie175">
+        <div class="product-image">
+          <img src="img/EDDIE175.jpeg" alt="Martillo hidráulico EDDIE175" loading="lazy">
+        </div>
+
+        <div class="product-body">
+          <p class="product-type">LÍNEA PESADA · MONTAJE SUPERIOR</p>
+          <h3>EDDIE175</h3>
+          <p>Martillo de línea pesada para proyectos industriales y de minería de gran escala.</p>
+          <strong class="price">Consultar precio</strong>
+
+          <button class="button detail-button" type="button" data-detalle="eddie175">
+            Ver información técnica ↗
+          </button>
+
+          <div class="product-actions">
+            <div class="quantity">
+              <label for="cantidad-eddie175">Cantidad</label>
+              <input type="number" id="cantidad-eddie175" min="1" max="999" step="1" value="1">
+            </div>
+            <button class="button button-primary" type="button" data-agregar="eddie175" disabled>
+              Añadir al carrito
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="catalog-note">
+      Precios, disponibilidad y compatibilidad sujetos a confirmación comercial.
+    </p>
+
+  </div>
+</section>
+
+<!-- CARRITO DE COMPRAS -->
+<section class="section order" id="carrito">
+  <div class="container">
+    <p class="eyebrow dark"><span></span>TU PEDIDO</p>
+    <h2>Carrito de cotización<span class="orange">.</span></h2>
+
+    <div class="order-grid">
+
+      <!-- Productos seleccionados -->
+      <div class="empty-cart" id="productos-carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M2 3h3l3 13h12l2-9H6"></path>
+          <circle cx="9" cy="20" r="1.5"></circle>
+          <circle cx="19" cy="20" r="1.5"></circle>
+        </svg>
+        <h3>Tu carrito está vacío</h3>
+        <p>Aquí aparecerán los productos seleccionados y sus cantidades.</p>
+        <a class="button button-dark" href="#catalogo">Volver al catálogo</a>
+      </div>
+
+      <!-- Resumen del pedido -->
+      <aside class="order-summary">
+        <h3>Resumen de pedido</h3>
+
+        <div class="summary-line">
+          <span>Referencias</span>
+          <strong id="total-referencias">0</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Unidades</span>
+          <strong id="total-unidades">0</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Valor</span>
+          <strong>Por cotizar</strong>
+        </div>
+
+        <button class="button button-whatsapp" id="enviar-pedido" type="button" disabled>
+          Enviar pedido por WhatsApp
+        </button>
+
+        <p>Solicita precios y disponibilidad de los modelos seleccionados.</p>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- VENTANA FLOTANTE -->
+<dialog id="detalle" class="detail-dialog" aria-labelledby="detalle-titulo">
+
+  <button type="button" class="close-dialog" id="cerrar-detalle" aria-label="Cerrar información">×</button>
+
+  <div class="detail-grid">
+
+    <div>
+      <img id="detalle-imagen" alt="">
+    </div>
+
+    <!-- Información cargada desde JavaScript -->
+    <div>
+      <p class="eyebrow dark" id="detalle-linea"></p>
+      <h2 id="detalle-titulo"></h2>
+      <p id="detalle-descripcion"></p>
+
+      <dl id="detalle-ficha" class="detail-specs"></dl>
+
+      <p class="catalog-note" id="detalle-fuente"></p>
+      <p class="catalog-note">Datos del fabricante. Consulta la configuración y compatibilidad del martillo.</p>
+
+      <div class="product-actions">
+        <div class="quantity">
+          <label for="detalle-cantidad">Cantidad</label>
+          <input type="number" id="detalle-cantidad" min="1" max="999" step="1" value="1">
+        </div>
+
+        <button class="button button-primary" id="detalle-agregar" type="button">
+          Añadir al carrito
+        </button>
+      </div>
+    </div>
+
+  </div>
+</dialog>
+
+<!-- NOTIFICACIONES -->
+<div id="notificacion" class="notification" role="status" aria-live="polite"></div>
+
+<!-- PIE DE PÁGINA -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© AditaEquipos SAS. Todos los derechos reservados.</span>
+    <a href="#inicio">Volver arriba ↑</a>
+  </div>
+</footer>
+
+</body>
+</html>
